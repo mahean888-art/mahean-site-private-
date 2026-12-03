@@ -19,7 +19,7 @@ def img(key, caption):
 ABOUT_PARAS = [
     ('lead', 'Hi, I&rsquo;m Mahean. I originally hail from the Global South and grew up on a farm where the internet didn&rsquo;t really reach until late 2020.'),
     ('', 'I recently founded ' + a('https://foresightmachines.com', 'Foresight Machines') + '.'),
-    ('', 'I study computational sciences at ' + a('https://www.minerva.edu', 'Minerva University') + ', which is backed by ' +
+    ('', 'I study computational sciences at ' + a('https://www.minerva.edu', 'Minerva University') + ', a new school backed by ' +
          a('https://www.benchmark.com', 'Benchmark') + ', and live in a different country each semester. '
          'When I&rsquo;m not abroad, I live in the great city of San Francisco.'),
     ('', 'Most recently, I spent a year on the core investment team at ' + a('https://m13.co', 'M13') +
