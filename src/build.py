@@ -92,6 +92,7 @@ w0, h0 = pim.size; side = min(w0, h0)
 pim = pim.crop(((w0-side)//2, 0, (w0+side)//2, side)).resize((128, 128), Image.LANCZOS)
 fb = io.BytesIO(); pim.save(fb, 'PNG', optimize=True)
 fav = 'data:image/png;base64,' + base64.b64encode(fb.getvalue()).decode()
+s = s.replace('<title>', '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">\n<title>', 1)
 s = s.replace('<title>', f'<link rel="icon" type="image/png" href="{fav}"><link rel="apple-touch-icon" href="{fav}">\n<title>', 1)
 # ---- meta
 s = re.sub(r'<meta name="description" content="[^"]*">',
