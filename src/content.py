@@ -30,8 +30,24 @@ ABOUT_PARAS = [
 INTERESTS = []
 
 # 01 simulation -------------------------------------------------------------
+INTERESTS.append(('cross-dimensional-bazaar', 'Cross-dimensional bazaar', [
+    'The biggest idea I know of is the Big Market from the French comic <i>Val&eacute;rian and Laureline</i>: a bazaar of thousands of stalls that lives in another dimension. To everyone else it&rsquo;s an empty desert. Put on a headset and gloves, and you walk into it, trade in it and touch things that aren&rsquo;t physically there.',
+    'Building one takes two things. The software is a shared layer anchored to real places, which is what my first software project, ' + a('https://devpost.com/software/oasis-labs', 'Oasis Labs') + ', tried to be. The hardware is glasses light enough to wear all day. Those need lenses far thinner than glass, which is why I studied metamaterials. I&rsquo;m very optimistic we&rsquo;ll build one.',
+], notes(
+    a('https://devpost.com/software/oasis-labs', 'Oasis Labs') + ': digital objects anchored to real places, visible to anyone with the right device, and still there when you come back.',
+    'Pok&eacute;mon Go (2016) showed the demand: millions of people walked around their cities to find creatures that only existed on their screens.',
+    'The bottleneck is optics. Ordinary lenses bend light with thick curved glass, which is too heavy for glasses you&rsquo;d wear all day.',
+    wiki('Metalens', 'Metalenses') + ' focus light with a flat layer of nanopillars, each shaped to delay light by a precise amount. Capasso&rsquo;s group at Harvard made them work across visible light in 2016.',
+) + img('metalens', 'A metalens under an electron microscope. Each dot is a nanostructure; together they act as a lens.') + notes(
+    'Ivan Sutherland built the first head-mounted display in 1968. It was so heavy it hung from the ceiling, so it was nicknamed ' + wiki('The_Sword_of_Damocles_(virtual_reality)', 'the Sword of Damocles') + '.',
+    wiki('Valerian_and_the_City_of_a_Thousand_Planets', '<i>Valerian</i>') + ' (2017): tourists stand in an empty desert, put on a headset and gloves, and walk into the Big Market, a bazaar of thousands of stalls in another dimension. Without the gear, it&rsquo;s just sand.',
+    'The film is based on ' + wiki('Val%C3%A9rian_and_Laureline', '<i>Val&eacute;rian and Laureline</i>') + ', the French comic by Christin and M&eacute;zi&egrave;res.',
+    'Also: Vernor Vinge, <i>Rainbows End</i>. Keiichi Matsuda, <i>Hyper-Reality</i> (short film, 2016). Matthew Ball, <i>The Metaverse</i>.',
+)))
+
+# 04 capital ----------------------------------------------------------------
 INTERESTS.append(('simulation', 'Simulation', [
-    'I got into it through the simulation hypothesis, mostly via Rizwan Virk&rsquo;s book <i>The Simulation Hypothesis</i>, which connects it to science, religion and Eastern mysticism.',
+    'I got into it through the simulation hypothesis, the question of whether our own world runs on something underneath. It sits where science, religion and Eastern mysticism meet, and I still find it hard to put down.',
     'These days I mostly think about simulating whole populations and the systems they live in, from a single company to a city to an entire economy. '
     + a('https://foresightmachines.com', 'Foresight Machines') + ' is my attempt at it. I think it has only just become possible.',
 ], notes(
@@ -75,22 +91,6 @@ INTERESTS.append(('superforecasting', 'Superforecasting', [
 )))
 
 # 03 augmented reality ------------------------------------------------------
-INTERESTS.append(('augmented-reality', 'Augmented reality', [
-    'My first software project, ' + a('https://devpost.com/software/oasis-labs', 'Oasis Labs') + ', tried to build a spatial layer on top of physical reality. The bet was that the platform after the smartphone would be the world itself, with its own social life and commerce.',
-    'Later I studied metamaterials, because glasses you wear every day need much thinner lenses. The closest thing I&rsquo;ve seen to what I was trying to build is the Big Market in <i>Valerian and the City of a Thousand Planets</i>: a whole bazaar you can only see with a headset, sitting on top of an empty desert. I&rsquo;m very optimistic.',
-], notes(
-    a('https://devpost.com/software/oasis-labs', 'Oasis Labs') + ': digital objects anchored to real places, visible to anyone with the right device, and still there when you come back.',
-    'Pok&eacute;mon Go (2016) showed the demand: millions of people walked around their cities to find creatures that only existed on their screens.',
-    'The bottleneck is optics. Ordinary lenses bend light with thick curved glass, which is too heavy for glasses you&rsquo;d wear all day.',
-    wiki('Metalens', 'Metalenses') + ' focus light with a flat layer of nanopillars, each shaped to delay light by a precise amount. Capasso&rsquo;s group at Harvard made them work across visible light in 2016.',
-) + img('metalens', 'A metalens under an electron microscope. Each dot is a nanostructure; together they act as a lens.') + notes(
-    'Ivan Sutherland built the first head-mounted display in 1968. It was so heavy it hung from the ceiling, so it was nicknamed ' + wiki('The_Sword_of_Damocles_(virtual_reality)', 'the Sword of Damocles') + '.',
-    wiki('Valerian_and_the_City_of_a_Thousand_Planets', '<i>Valerian</i>') + ' (2017): tourists stand in an empty desert, put on a headset and gloves, and walk into the Big Market, a bazaar of thousands of stalls in another dimension. Without the gear, it&rsquo;s just sand.',
-    'The film is based on ' + wiki('Val%C3%A9rian_and_Laureline', '<i>Val&eacute;rian and Laureline</i>') + ', the French comic by Christin and M&eacute;zi&egrave;res.',
-    'Also: Vernor Vinge, <i>Rainbows End</i>. Keiichi Matsuda, <i>Hyper-Reality</i> (short film, 2016). Matthew Ball, <i>The Metaverse</i>.',
-)))
-
-# 04 capital ----------------------------------------------------------------
 INTERESTS.append(('capital', 'Capital', [
     'Which ideas get funded decides which futures get built.',
     'A year deploying venture capital at ' + a('https://m13.co', 'M13') + ' left me thinking the biggest problems are time and speed: too little money for things that take a decade to prove, and too much process for small bets.',
