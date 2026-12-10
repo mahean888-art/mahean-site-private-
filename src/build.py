@@ -40,10 +40,7 @@ assert n == 1
 
 # ---- sidebar: clean alphabetical page list, no decorative header or indices
 a = s.index('<div class="folders">'); e = s.index('</div><p class="foot">', a) + len('</div>')
-all_pages = [('about', 'About'), ('notes', 'Notes'), ('bookshelf', 'Bookshelf')] + [
-    (sl, html.unescape(t)) for sl, t, _, _ in C.INTERESTS
-]
-all_pages.sort(key=lambda pair: pair[1].lower())
+all_pages = [('about', 'About'), ('notes', 'Notes'), ('bookshelf', 'Bookshelf')]
 nav_items = ''.join(
     f'<li><a href="#{sl}" data-title="{html.escape(title)}">{html.escape(title)}</a></li>'
     for sl, title in all_pages
@@ -61,7 +58,7 @@ s = s[:a] + folders_html + s[e:]
 portrait = re.search(r'<img class="portrait"[^>]*>', s).group(0)
 def about_html():
     paras = ''.join(f'<p class="{c}">{t}</p>\n' if c else f'<p>{t}</p>\n' for c, t in C.ABOUT_PARAS)
-    items = ''.join(f'<li><a class="int-title" href="#{sl}">{t}</a>' + ''.join(f'<p>{x}</p>' for x in short) + '</li>'
+    items = ''.join(f'<li><h3 class="int-title">{t}</h3>' + ''.join(f'<p>{x}</p>' for x in short) + '</li>'
                     for sl, t, short, _ in C.INTERESTS)
     return ('<header class="intro">\n' + portrait + '\n<div><h1>Mahean<br>Magamemnon</h1></div>\n</header>\n' + paras +
             '<div class="contact"><a href="mailto:mahean888@gmail.com">mahean888@gmail.com</a><a href="https://x.com/maheanmm">X / maheanmm</a></div>\n'
@@ -79,8 +76,7 @@ def page(i, sl, t, body):
     return (f'<template id="page-{sl}">\n<p class="crumb"><a href="#about">Interests</a> <span>{i} / {N}</span></p>'
             f'<h1 class="page-title">{t}</h1><div class="sub">{body}</div>'
             f'<p class="back"><a href="#about">&larr; About</a></p>\n</template>')
-k = s.index('<template id="page-notes">')
-s = s[:k] + '\n'.join(page(i, sl, t, body) for i, (sl, t, _, body) in enumerate(C.INTERESTS, 1)) + '\n' + s[k:]
+# Interests live only on About now; the per-interest pages are no longer generated.
 s = s.replace('<h2>notes</h2>', '<h2>Notes</h2>').replace('<h2>bookshelf</h2>', '<h2>Bookshelf</h2>')
 
 sub_once('inset: 0 0 0 50%;\n  z-index: -1;', 'inset: 0;\n  z-index: -1;')
