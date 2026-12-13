@@ -31,8 +31,8 @@ INTERESTS = []
 
 # 01 simulation -------------------------------------------------------------
 INTERESTS.append(('cross-dimensional-bazaar', 'Cross-dimensional bazaar', [
-    'The biggest idea I know of is the Big Market from the French comic <i>Val&eacute;rian and Laureline</i>: a bazaar of thousands of stalls that lives in another dimension. To everyone else it&rsquo;s an empty desert. Put on a headset and gloves, and you walk into it, trade in it and touch things that aren&rsquo;t physically there.',
-    'Building one takes two things. The software is a shared layer anchored to real places, which is what my first software project, ' + a('https://devpost.com/software/oasis-labs', 'Oasis Labs') + ', tried to be. The hardware is glasses light enough to wear all day. Those need lenses far thinner than glass, which is why I studied metamaterials. I&rsquo;m very optimistic we&rsquo;ll build one.',
+    'There&rsquo;s a market in <i>Val&eacute;rian</i> that only exists if you&rsquo;re wearing the headset. Tourists stand in an empty desert, put on goggles and gloves, and start haggling with merchants who are, technically, in another dimension. I want that to be real.',
+    'My first software project, ' + a('https://devpost.com/software/oasis-labs', 'Oasis Labs') + ', was an early swing at the software side: things pinned to real places that stay there for the next person. The hardware side is harder. Glasses you&rsquo;d actually wear all day need lenses much thinner than glass, which is how I ended up reading about metamaterials.',
 ], notes(
     a('https://devpost.com/software/oasis-labs', 'Oasis Labs') + ': digital objects anchored to real places, visible to anyone with the right device, and still there when you come back.',
     'Pok&eacute;mon Go (2016) showed the demand: millions of people walked around their cities to find creatures that only existed on their screens.',
@@ -47,9 +47,9 @@ INTERESTS.append(('cross-dimensional-bazaar', 'Cross-dimensional bazaar', [
 
 # 04 capital ----------------------------------------------------------------
 INTERESTS.append(('simulation', 'Simulation', [
-    'I got into it through the simulation hypothesis, the question of whether our own world runs on something underneath. It sits where science, religion and Eastern mysticism meet, and I still find it hard to put down.',
-    'These days I mostly think about simulating whole populations and the systems they live in, from a single company to a city to an entire economy. '
-    + a('https://foresightmachines.com', 'Foresight Machines') + ' is my attempt at it. I think it has only just become possible.',
+    'I got hooked on the simulation hypothesis early. It&rsquo;s one of the few questions that physicists, priests and mystics all have opinions on, and nobody can settle.',
+    'The version I actually work on is smaller and more useful: simulate a company, a city or an economy well enough to try a decision before making it for real. That&rsquo;s what '
+    + a('https://foresightmachines.com', 'Foresight Machines') + ' is for. It only recently became possible.',
 ], notes(
     wiki('Simulation_hypothesis', 'Bostrom&rsquo;s 2003 argument') + ' is still the cleanest version: if civilisations run detailed simulations of their ancestors, simulated minds will vastly outnumber real ones.',
     'Musk, 2016: the odds we live in base reality are &ldquo;one in billions.&rdquo;',
