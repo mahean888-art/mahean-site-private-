@@ -53,10 +53,11 @@ interest('planetary-engineering', 'Planetary engineering',
     'What would it take to do this deliberately and reversibly? And who should get to decide?')
 
 interest('planetary-aesthetics', 'Planetary aesthetics',
-    'Why are so few modern buildings beautiful, when Brunelleschi managed it in Florence with four million bricks and no supporting frame? '
-    'And why is the land at night lit only by wires, when much of the deep sea lights itself? '
-    '(Bioluminescence evolved independently dozens of times, almost always in the ocean.) ' +
-    LAURELIN + ' is my attempt to bring it ashore, bright enough to matter.')
+    'How the Earth looks, by day and by night, is mostly an accident of what we build and how we light it. '
+    'Brunelleschi treated beauty as an engineering problem: the dome of Florence took four million bricks and no supporting frame, '
+    'and people have protected it for nearly six centuries. Our nights get no such care. We light them with wire and glass, while much of the deep sea lights itself. '
+    '(Bioluminescence evolved independently dozens of times, almost always in the ocean.) What would a city look like if its light grew? ' +
+    LAURELIN + ' is my attempt to find out.')
 
 interest('space-economy', 'Space economy',
     'Launch costs have fallen roughly twentyfold since the Shuttle. '
