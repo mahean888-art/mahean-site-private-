@@ -36,8 +36,9 @@ def interest(slug, title, *paras):
 interest('cross-dimensional-bazaar', 'Cross-dimensional bazaar',
     'The Big Market in <i>Val&eacute;rian</i> is a bazaar of countless stalls in another dimension, laid over an empty desert and entered with a headset. '
     'I think it&rsquo;s the most interesting thing left to build in consumer computing. '
-    'It needs a shared map of the world, precise to the centimetre, and glasses light enough to wear all day; I worked on the first with ' +
-    a('https://devpost.com/software/oasis-labs', 'Oasis Labs') + ' and studied metamaterials for the second. '
+    'It needs a shared map of the world, precise to the centimetre, and hardware light enough to wear all day. ' +
+    a('https://devpost.com/software/oasis-labs', 'Oasis Labs') + ' was my attempt at the software. '
+    'For the hardware, the answer may be metamaterials: lenses far thinner than glass, and the same principles applied to sound, so that more than sight can be augmented. '
     'What happens to cities when a shop no longer needs land?')
 
 interest('simulation', 'Simulation',
@@ -69,9 +70,10 @@ interest('space-sustainability', 'Space sustainability',
     '(In my last year of school I used machine learning to track orbital debris, and the project won the NASA Space Apps Challenge.)')
 
 interest('capital', 'Capital',
-    'Venture capital is very good at funding software and much worse at funding things that take ten years just to prove: reactors, new materials, medicines. '
-    'I spent a year investing at ' + a('https://m13.co', 'M13') +
-    ' and keep returning to the question of what the right instrument is for a thirty-year project.')
+    'Venture capital works best when a company can show progress within two or three years, as most software companies can. '
+    'Reactors, new materials and medicines often need a decade to reach their first proof, about as long as a fund lasts. '
+    'What would the right instrument for a thirty-year project look like, and who would hold it? '
+    '(I spent a year investing at ' + a('https://m13.co', 'M13') + '.)')
 
 interest('strategy-games', 'Strategy games',
     '<i>The Battle of Polytopia</i> has a small map and a short tech tree, yet very deep play; '
