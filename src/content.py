@@ -70,10 +70,11 @@ interest('space-sustainability', 'Space sustainability',
     '(In my last year of school I used machine learning to track orbital debris, and the project won the NASA Space Apps Challenge.)')
 
 interest('capital', 'Capital',
-    'Money follows what worked last. At ' + a('https://m13.co', 'M13') +
-    ' I watched the same few categories get funded many times over, while reactors, new materials and medicines struggled to raise at all, '
-    'largely because a ten-year fund cannot wait for a ten-year proof. The result is crowding in one place and neglect in another. '
-    'How should patience be priced, and who should hold the instrument that prices it?')
+    'Financial instruments get invented to fit the shape of the work. Medieval Venice funded trade one voyage at a time through the <i>commenda</i>. '
+    'When voyages to Asia began taking years, the Dutch East India Company (1602) created permanent capital and tradable shares. '
+    'Venture capital is the instrument shaped for software: ten-year funds, power-law returns, fast feedback. At ' + a('https://m13.co', 'M13') +
+    ' I saw what happens when it is applied to everything: the category of the moment gets funded many times over, while companies building reactors, materials or medicines, '
+    'whose first proof can outlast the fund, struggle to raise. What is the 1602 for work on a thirty-year clock?')
 
 interest('strategy-games', 'Strategy games',
     '<i>The Battle of Polytopia</i> has a small map and a short tech tree, yet very deep play; '
