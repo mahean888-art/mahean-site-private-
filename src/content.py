@@ -34,48 +34,47 @@ def interest(slug, title, *paras):
     INTERESTS.append((slug, title, list(paras), ''))
 
 interest('cross-dimensional-bazaar', 'Cross-dimensional bazaar',
-    'In <i>Val&eacute;rian</i> there is a vast market standing on an empty desert. It exists in another dimension, and one enters by putting on a helmet. '
-    'I have wanted to build it since I first saw it. ' + a('https://devpost.com/software/oasis-labs', 'Oasis Labs') +
-    ' was my attempt at the part that is software, a map of the world that every device agrees on. '
-    'The part that is physics is the lens, which must be thin enough to wear all day, and that led me to metamaterials.')
+    'The Big Market in <i>Val&eacute;rian</i> is a bazaar of countless stalls in another dimension, laid over an empty desert and entered with a headset. '
+    'I think it&rsquo;s the most interesting thing left to build in consumer computing. '
+    'It needs a shared map of the world, precise to the centimetre, and glasses light enough to wear all day; I worked on the first with ' +
+    a('https://devpost.com/software/oasis-labs', 'Oasis Labs') + ' and studied metamaterials for the second. '
+    'What happens to cities when a shop no longer needs land?')
 
-interest('simulation', 'Simulation of systems',
-    'A machine can now answer for a thousand people nearly as they would answer for themselves, so imitating a population is largely done. A system is harder. '
-    'A port, a grid and a market each keep their own rules and delays, and a decision taken in one is felt in another months later, when no one remembers the cause. '
-    'I want to run the whole forward before the decision is made and see where it breaks. A forecast is then one number the simulation produces. ' +
-    a('https://foresightmachines.com', 'Foresight Machines') + ' is that work.')
+interest('simulation', 'Simulation',
+    'We can now simulate people reasonably well. We can&rsquo;t yet simulate the systems they live in (supply chains, power grids, markets, institutions), each with its own rules and delays. '
+    'Most important decisions still get made without any rehearsal. '
+    'How much of a system has to be modelled before a simulation can be trusted with a real decision? ' +
+    a('https://foresightmachines.com', 'Foresight Machines') + ' is working on this.')
 
 interest('planetary-engineering', 'Planetary engineering',
-    'The Earth receives 173,000 terawatts from the Sun and mankind uses about 20, so the planet&rsquo;s budget is barely touched. '
-    'One part in a hundred of the sunlight it reflects outweighs all the carbon we have burned. '
-    'Rain has been made to fall, carbon turned to stone and clouds whitened, each on a small scale. '
-    'What interests me is the step after: who may turn such a dial, on what evidence, and how it is turned back.')
+    'We&rsquo;re already engineering the planet, just inadvertently. '
+    'Rain can be induced, carbon turned to stone within two years, and clouds brightened, all at small scale. '
+    'What would it take to do this deliberately and reversibly? And who should get to decide?')
 
 interest('planetary-aesthetics', 'Planetary aesthetics',
-    'How the Earth looks is mostly decided by accident. At night the sea glows with living things and the land is lit by wire. '
-    'Life found the method of making light ninety-four times, nearly always under water, and ' + LAURELIN +
-    ' is my effort to bring it ashore, bright enough to use. By day the question is buildings. '
-    'Brunelleschi closed the dome of Florence with four million bricks and no centring, and the city has kept it for six hundred years, because what is built beautifully is defended.')
+    'Why are so few modern buildings beautiful, when Brunelleschi managed it in Florence with four million bricks and no supporting frame? '
+    'And why is the land at night lit only by wires, when much of the deep sea lights itself? '
+    '(Bioluminescence evolved independently dozens of times, almost always in the ocean.) ' +
+    LAURELIN + ' is my attempt to bring it ashore, bright enough to matter.')
 
 interest('space-economy', 'Space economy',
-    'To carry a kilogram to orbit cost $54,000 on the Shuttle and costs under $3,000 now. '
-    'Trade has always followed the freight rate: grain followed the ship, and cities followed the railway. '
-    'The open matter is which cargo pays first, whether power sent down, materials made in weightlessness or metals taken from asteroids. I do not know the order yet.')
+    'Launch costs have fallen roughly twentyfold since the Shuttle. '
+    'Past drops in freight costs, from railways to shipping containers, created industries nobody planned. '
+    'Which will cheap orbit create first: power, manufacturing, mining, or something we haven&rsquo;t thought of yet?')
 
 interest('space-sustainability', 'Space sustainability',
-    'Orbit fills. Some forty thousand objects are tracked above us and a million more are too small to see, all moving at seven kilometres a second. '
-    'Past a certain number the collisions feed themselves and an altitude is lost for a century. '
-    'I first met the problem at school, tracking debris with machine learning for NASA&rsquo;s Space Apps Challenge, which the project won. '
-    'The engineering can be done. The law is missing, since no one is charged for what he leaves behind.')
+    'Low Earth orbit is a commons with no one responsible for it. '
+    'Past a certain density, collisions make debris that causes more collisions, and whole altitudes can become unusable for decades. '
+    'Tracking is a data problem; removal is an incentive problem. '
+    '(In my last year of school I used machine learning to track orbital debris, and the project won the NASA Space Apps Challenge.)')
 
 interest('capital', 'Capital',
-    'Money decides which things exist. A venture fund lives ten years and is saved by one or two companies in thirty. '
-    'That arrangement builds software well, and reactors, materials and medicines poorly, since those take ten years merely to prove. '
-    'I saw this from inside during a year at ' + a('https://m13.co', 'M13') +
-    '. The instrument that funds a thirty-year project as readily as a three-year one has not been invented.')
+    'Venture capital is very good at funding software and much worse at funding things that take ten years just to prove: reactors, new materials, medicines. '
+    'I spent a year investing at ' + a('https://m13.co', 'M13') +
+    ' and keep returning to the question of what the right instrument is for a thirty-year project.')
 
 interest('strategy-games', 'Strategy games',
-    '<i>The Battle of Polytopia</i> is a small game: a square map, a few technologies, turns of seconds. '
-    'It is also exact, and a city founded two turns early wins twenty turns later. '
-    'I have played it for thousands of hours and stood several times among the first ten in the world. '
-    'Wanting to know how much depth a game can carry, I built Azad, the game from Banks&rsquo;s <i>The Player of Games</i>.')
+    '<i>The Battle of Polytopia</i> has a small map and a short tech tree, yet very deep play; '
+    'I&rsquo;ve spent thousands of hours on it and been in the global top 10 several times. '
+    'How much complexity can a game carry before skill turns into bookkeeping? '
+    'I built a version of Azad, the game from Iain M. Banks&rsquo;s <i>The Player of Games</i>, partly to find out.')
