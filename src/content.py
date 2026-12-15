@@ -70,10 +70,10 @@ interest('space-sustainability', 'Space sustainability',
     '(In my last year of school I used machine learning to track orbital debris, and the project won the NASA Space Apps Challenge.)')
 
 interest('capital', 'Capital',
-    'Venture capital works best when a company can show progress within two or three years, as most software companies can. '
-    'Reactors, new materials and medicines often need a decade to reach their first proof, about as long as a fund lasts. '
-    'What would the right instrument for a thirty-year project look like, and who would hold it? '
-    '(I spent a year investing at ' + a('https://m13.co', 'M13') + '.)')
+    'Money follows what worked last. At ' + a('https://m13.co', 'M13') +
+    ' I watched the same few categories get funded many times over, while reactors, new materials and medicines struggled to raise at all, '
+    'largely because a ten-year fund cannot wait for a ten-year proof. The result is crowding in one place and neglect in another. '
+    'How should patience be priced, and who should hold the instrument that prices it?')
 
 interest('strategy-games', 'Strategy games',
     '<i>The Battle of Polytopia</i> has a small map and a short tech tree, yet very deep play; '
