@@ -40,7 +40,7 @@ assert n == 1
 
 # ---- sidebar: clean alphabetical page list, no decorative header or indices
 a = s.index('<div class="folders">'); e = s.index('</div><p class="foot">', a) + len('</div>')
-all_pages = [('about', 'About'), ('notes', 'Notes'), ('bookshelf', 'Bookshelf')]
+all_pages = [('about', 'About'), ('logs', 'Logs'), ('bookshelf', 'Bookshelf')]
 nav_items = ''.join(
     f'<li><a href="#{sl}" data-title="{html.escape(title)}">{html.escape(title)}</a></li>'
     for sl, title in all_pages
@@ -62,7 +62,7 @@ def about_html():
                     for sl, t, short, _ in C.INTERESTS)
     return ('<header class="intro">\n' + portrait + '\n<div><h1>Mahean<br>Magamemnon</h1></div>\n</header>\n' + paras +
             '<div class="contact"><a href="mailto:mahean888@gmail.com">mahean888@gmail.com</a><a href="https://x.com/maheanmm">X / maheanmm</a></div>\n'
-            '<section class="interests"><h2>Interests</h2><ul>' + items + '</ul></section>')
+            '<section class="interests"><h2>Interests and notes</h2><ul>' + items + '</ul></section>')
 a = s.index('<main id="content" tabindex="-1">') + len('<main id="content" tabindex="-1">')
 b = s.index('</main>', a); s = s[:a] + about_html() + s[b:]
 a = s.index('<template id="page-about">') + len('<template id="page-about">\n')
@@ -77,7 +77,7 @@ def page(i, sl, t, body):
             f'<h1 class="page-title">{t}</h1><div class="sub">{body}</div>'
             f'<p class="back"><a href="#about">&larr; About</a></p>\n</template>')
 # Interests live only on About now; the per-interest pages are no longer generated.
-s = s.replace('<h2>notes</h2>', '<h2>Notes</h2>').replace('<h2>bookshelf</h2>', '<h2>Bookshelf</h2>')
+s = s.replace('<template id="page-notes">', '<template id="page-logs">').replace('<h2>notes</h2>', '<h2>Logs</h2>').replace('<h2>bookshelf</h2>', '<h2>Bookshelf</h2>')
 
 sub_once('inset: 0 0 0 50%;\n  z-index: -1;', 'inset: 0;\n  z-index: -1;')
 sub_once('linear-gradient(90deg, #1b3550 0%, rgba(27,53,80,.7) 50%, rgba(27,53,80,.35))', 'linear-gradient(90deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0) 100%)')
