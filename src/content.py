@@ -72,9 +72,9 @@ interest('space-sustainability', 'Space sustainability',
 interest('capital', 'Capital',
     'Financial instruments get invented to fit the shape of the work. Medieval Venice funded trade one voyage at a time through the <i>commenda</i>. '
     'When voyages to Asia began taking years, the Dutch East India Company (1602) created permanent capital and tradable shares. '
-    'Venture capital is the instrument shaped for software: ten-year funds, power-law returns, fast feedback. Today it is used for nearly everything. At ' + a('https://m13.co', 'M13') +
-    ' that meant the category of the moment raised round after round, while companies building reactors, materials or medicines, '
-    'whose first proof can outlast the fund, struggled to raise at all. What is the 1602 for work on a thirty-year clock?')
+    'Venture capital is the instrument shaped for software: ten-year funds, power-law returns, fast feedback. Seen from inside ' + a('https://m13.co', 'M13') +
+    ', the result is predictable: the category of the moment gets funded many times over, while companies building reactors, materials or medicines, '
+    'whose first proof can outlast the fund, struggle to raise. What is the 1602 for work on a thirty-year clock?')
 
 interest('strategy-games', 'Strategy games',
     '<i>The Battle of Polytopia</i> has a small map and a short tech tree, yet very deep play; '
